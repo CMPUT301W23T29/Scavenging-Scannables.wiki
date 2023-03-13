@@ -1,5 +1,5 @@
 # User Interface
-![image](https://user-images.githubusercontent.com/80617508/218571613-39359239-8e17-41d3-93c1-871ac9891b8a.png)
+![image](https://user-images.githubusercontent.com/80617508/224841129-3fa4bd5b-638b-4d0a-a665-30cb2d9900ef.png)
 https://www.figma.com/file/WRi5sjiIcYrKaighoB6pNP/User-Interface?node-id=0%3A1&t=TOfUTbsK0Rev3a3H-1
 * QR codes will not be stored. Used as placeholders for real images in this mockup.
 # Storyboard
