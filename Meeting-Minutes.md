@@ -9,7 +9,7 @@ glory  :
 
 jchen  :Met everyone in the lab
 
-rkorde : 
+rkorde : Met everyone in the team for the first time.
 
 shunyu : Met everyone in the lab
 
@@ -29,7 +29,7 @@ glory  :
 
 jchen  :Divided project part2 into 3 part, me and zhi work on Product Backlog 
 
-rkorde : 
+rkorde :  Proposed a name for the project and divided the work. Glory and I took on UI and StoryBoard Sequence.
 
 shunyu : Discussed names, tools, and assigned work (CRC cards with Darren)
 
@@ -48,7 +48,7 @@ glory  :
 
 jchen  :Talk about the project part 2
 
-rkorde : 
+rkorde : Proposed a UML diagram on everyone's suggestions to create different classes for CRC cards, UI, and Product Backlog.
 
 shunyu : Update on progress 
 
@@ -84,7 +84,7 @@ glory  :
 
 jchen  :Discuss some question with others
 
-rkorde : 
+rkorde : Pre-checkup with everyone before the project part 1 deliverables were dude. Worked with Glory to further discuss the UI and the StoryBoard Sequence.
 
 shunyu : Discussed progress and asked questions, finishing touches on part 2
 
@@ -102,7 +102,7 @@ glory  :
 
 jchen  :Completed Product Backlog with zhi
 
-rkorde : 
+rkorde : Completed UI and StroyBoard Sequence with Glory
 
 shunyu : 
 
@@ -120,7 +120,7 @@ glory  :
 
 jchen  :Assigned user story US01.04.01, US01.05.01, US01.06.01, US01.07.01
 
-rkorde : 
+rkorde : Assigned User Story US02.01.01
 
 shunyu : Assigned signup/login functionality, and Firestore implementation
 
@@ -139,7 +139,7 @@ glory  :
 
 jchen  :Assigned Searching US05.01.01
 
-rkorde : 
+rkorde : Working on assigned User Story while also taking on US02.02.01 
 
 shunyu : 
 
@@ -158,7 +158,7 @@ glory  :
 
 jchen  :Discussed about structure of QrCode and Player class, and some question
 
-rkorde : 
+rkorde : Discussed and proposed the naming system for the QR code while also learning about the QR scoring system to discuss it further with Glory and Darren for Visual and Scoring system of QR codes.
 
 shunyu : Talked over FirestoreDatabaseController implementation and how to use, finished up signup activity
 
@@ -177,7 +177,7 @@ glory  :
 
 jchen  :Discuss some question about my work, and finished my work on 03/13/2023
 
-rkorde : 
+rkorde : Discussed the QR scanner and the camera functionality for the assigned user stories.
 
 shunyu : Discussed progress, which user stories completed, still working on, assigned remaining jobs and helped others with remaining user stories.
 
