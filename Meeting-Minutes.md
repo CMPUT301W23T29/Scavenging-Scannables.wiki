@@ -3,7 +3,7 @@ __________________________________________________
 Date: 02/02/2023
 
 
-darren : 
+darren : Met everyone on the team, collectively created a Github page for our project
 
 glory  :
 
@@ -23,7 +23,7 @@ __________________________________________________
 Date: 02/03/2023
 
 
-darren : 
+darren : Proposed name for project, helped divide work between group members, Shunyu and I decided to work together on CRC cards.
 
 glory  :
 
