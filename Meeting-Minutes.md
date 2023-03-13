@@ -13,7 +13,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Met everyone in the lab
 
 
 
@@ -33,7 +33,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Divided project part2 into 3 part, me and jchen work on Product Backlog 
 
 
 
@@ -52,7 +52,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Discuss about the project part 2, rkorde make a simple uml to help us do it
 
 
 Absence: Darren
@@ -70,7 +70,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Discussed individual progress on project part 2, jchen and I almost finish Product Backlog
 
 
 Absence: No absences
@@ -106,7 +106,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Completed Product Backlog with jchen
 
 
 Absence: Shunyu
@@ -124,7 +124,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Assigned user story US01.01.01, US01.02.01, US01.03.01
 
 
 
@@ -143,13 +143,13 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : 
 
 
 
 Absence: Shunyu
 __________________________________________________
-Date: 03/07/2023
+Date: 03/06/2023
 
 
 darren : Discussed individual progress, as well as any concerns/questions about implementation
@@ -162,13 +162,13 @@ rkorde :
 
 shunyu : 
 
-zhi    :
+zhi    : Discussed about structure of QrCode and Player class
 
 
 
 Absence: No absences
 __________________________________________________
-Date: 03/9/2023
+Date: 03/09/2023
 
 
 darren : Discussed specific implementation and asked questions surrounding visual represenations for QR codes
@@ -181,8 +181,7 @@ rkorde :
 
 shunyu : 
 
-zhi    :
-
+zhi    : Asked some questions about the user story i worked on
 
 
 Absence: Glory
