@@ -11,7 +11,7 @@ jchen  :Met everyone in the lab
 
 rkorde : 
 
-shunyu : 
+shunyu : Met everyone in the lab
 
 zhi    : Met everyone in the lab
 
@@ -31,7 +31,7 @@ jchen  :Divided project part2 into 3 part, me and zhi work on Product Backlog
 
 rkorde : 
 
-shunyu : 
+shunyu : Discussed names, tools, and assigned work (CRC cards with Darren)
 
 zhi    : Divided project part2 into 3 part, me and jchen work on Product Backlog 
 
@@ -50,7 +50,7 @@ jchen  :Talk about the project part 2
 
 rkorde : 
 
-shunyu : 
+shunyu : Update on progress 
 
 zhi    : Discuss about the project part 2, rkorde make a simple uml to help us do it
 
@@ -68,7 +68,7 @@ jchen  :Did work for project part2, I and zhi almost done with Product Backlog
 
 rkorde : 
 
-shunyu : 
+shunyu : Updates on progress
 
 zhi    : Discussed individual progress on project part 2, jchen and I almost finish Product Backlog
 
@@ -86,7 +86,7 @@ jchen  :Discuss some question with others
 
 rkorde : 
 
-shunyu : 
+shunyu : Discussed progress and asked questions, finishing touches on part 2
 
 zhi    :
 
@@ -122,7 +122,7 @@ jchen  :Assigned user story US01.04.01, US01.05.01, US01.06.01, US01.07.01
 
 rkorde : 
 
-shunyu : 
+shunyu : Assigned signup/login functionality, and Firestore implementation
 
 zhi    : Assigned user story US01.01.01, US01.02.01, US01.03.01
 
@@ -160,7 +160,7 @@ jchen  :Discussed about structure of QrCode and Player class, and some question
 
 rkorde : 
 
-shunyu : 
+shunyu : Talked over FirestoreDatabaseController implementation and how to use, finished up signup activity
 
 zhi    : Discussed about structure of QrCode and Player class
 
@@ -179,7 +179,7 @@ jchen  :Discuss some question about my work, and finished my work on 03/13/2023
 
 rkorde : 
 
-shunyu : 
+shunyu : Discussed progress, which user stories completed, still working on, assigned remaining jobs and helped others with remaining user stories.
 
 zhi    : Asked some questions about the user story i worked on
 
