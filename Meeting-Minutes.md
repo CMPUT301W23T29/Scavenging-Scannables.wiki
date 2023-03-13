@@ -7,7 +7,7 @@ darren : Met everyone on the team, collectively created a Github page for our pr
 
 glory  :
 
-jchen  :
+jchen  :Met everyone in the lab
 
 rkorde : 
 
@@ -27,7 +27,7 @@ darren : Proposed name for project, helped divide work between group members, Sh
 
 glory  :
 
-jchen  :
+jchen  :Divided project part2 into 3 part, me and zhi work on Product Backlog 
 
 rkorde : 
 
@@ -46,7 +46,7 @@ darren :
 
 glory  :
 
-jchen  :
+jchen  :Talk about the project part 2
 
 rkorde : 
 
@@ -64,7 +64,7 @@ darren : Discussed individual progress on project part 2, Shunyu and I had not c
 
 glory  :
 
-jchen  :
+jchen  :Did work for project part2, I and zhi almost done with Product Backlog
 
 rkorde : 
 
@@ -82,7 +82,7 @@ darren :
 
 glory  :
 
-jchen  :
+jchen  :Discuss some question with others
 
 rkorde : 
 
@@ -100,7 +100,7 @@ darren : Completed CRC cards with Shunyu
 
 glory  :
 
-jchen  :
+jchen  :Completed Product Backlog with zhi
 
 rkorde : 
 
@@ -118,7 +118,7 @@ darren :
 
 glory  :
 
-jchen  :
+jchen  :Assigned user story US01.04.01, US01.05.01, US01.06.01, US01.07.01
 
 rkorde : 
 
@@ -137,7 +137,7 @@ darren : Was absent for previous meeting, Caught up on progress on current issue
 
 glory  :
 
-jchen  :
+jchen  :Assigned Searching US05.01.01
 
 rkorde : 
 
@@ -156,7 +156,7 @@ darren : Discussed individual progress, as well as any concerns/questions about 
 
 glory  :
 
-jchen  :
+jchen  :Discussed about structure of QrCode and Player class, and some question
 
 rkorde : 
 
@@ -175,7 +175,7 @@ darren : Discussed specific implementation and asked questions surrounding visua
 
 glory  :
 
-jchen  :
+jchen  :Discuss some question about my work, and finished my work on 03/13/2023
 
 rkorde : 
 
