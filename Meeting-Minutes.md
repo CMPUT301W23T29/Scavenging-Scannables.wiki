@@ -133,7 +133,7 @@ __________________________________________________
 Date: 03/02/2023
 
 
-darren : 
+darren : Was absent for previous meeting, Caught up on progress on current issues, as well as decided to work on US 2.06.01 and 2.05.01.
 
 glory  :
 
@@ -152,7 +152,7 @@ __________________________________________________
 Date: 03/07/2023
 
 
-darren : 
+darren : Discussed individual progress, as well as any concerns/questions about implementation
 
 glory  :
 
@@ -171,7 +171,7 @@ __________________________________________________
 Date: 03/9/2023
 
 
-darren : 
+darren : Discussed specific implementation and asked questions surrounding visual represenations for QR codes
 
 glory  :
 
