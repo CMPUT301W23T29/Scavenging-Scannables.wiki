@@ -55,12 +55,12 @@ shunyu :
 zhi    :
 
 
-Absence: No absences
+Absence: Darren
 __________________________________________________
 Date: 02/07/2023
 
 
-darren : 
+darren : Spoke abnout proge
 
 glory  :
 
@@ -96,7 +96,7 @@ __________________________________________________
 Date:02/16/2023
 
 
-darren : 
+darren : Completed CRC cards with Shunyu
 
 glory  :
 
