@@ -44,7 +44,7 @@ Date: 02/05/2023
 
 darren : 
 
-glory  :
+glory  : Talked about work on part 2
 
 jchen  :Talk about the project part 2
 
@@ -62,7 +62,7 @@ Date: 02/07/2023
 
 darren : Discussed individual progress on project part 2, Shunyu and I had not completed CRC cards yet
 
-glory  :
+glory  : Talked about work on part 2
 
 jchen  :Did work for project part2, I and zhi almost done with Product Backlog
 
@@ -80,7 +80,7 @@ Date: 02/09/2023
 
 darren : 
 
-glory  :
+glory  : 
 
 jchen  :Discuss some question with others
 
