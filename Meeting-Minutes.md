@@ -60,7 +60,7 @@ __________________________________________________
 Date: 02/07/2023
 
 
-darren : Spoke abnout proge
+darren : Discussed individual progress on project part 2, Shunyu and I had not completed CRC cards yet
 
 glory  :
 
