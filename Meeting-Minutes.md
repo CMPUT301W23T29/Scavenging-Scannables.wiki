@@ -5,7 +5,7 @@ Date: 02/02/2023
 
 darren : Met everyone on the team, collectively created a Github page for our project
 
-glory  :
+glory  : Met everyone in the lab
 
 jchen  :Met everyone in the lab
 
@@ -25,7 +25,7 @@ Date: 02/03/2023
 
 darren : Proposed name for project, helped divide work between group members, Shunyu and I decided to work together on CRC cards.
 
-glory  :
+glory  : Took on UI and Storyboard
 
 jchen  :Divided project part2 into 3 part, me and zhi work on Product Backlog 
 
@@ -135,7 +135,7 @@ Date: 03/02/2023
 
 darren : Was absent for previous meeting, Caught up on progress on current issues, as well as decided to work on US 2.06.01 and 2.05.01.
 
-glory  :
+glory  : Caught up on group progress and decided to start working on QR scanner user stories
 
 jchen  :Assigned Searching US05.01.01
 
@@ -154,7 +154,7 @@ Date: 03/06/2023
 
 darren : Discussed individual progress, as well as any concerns/questions about implementation
 
-glory  :
+glory  : Talked about working on the QR scoring system and progress on the QR scanner in general
 
 jchen  :Discussed about structure of QrCode and Player class, and some question
 
