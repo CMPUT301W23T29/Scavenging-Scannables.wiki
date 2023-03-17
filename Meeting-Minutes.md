@@ -186,4 +186,18 @@ zhi    : Asked some questions about the user story i worked on
 
 Absence: Glory
 __________________________________________________
+Date: 03/16/2023
+
+darren : Discussed distribution of work for final checkpoint, Shunyu and I will implement geolocation functionality.
+
+glory  :
+
+jchen  :
+
+rkorde :
+
+shunyu :
+
+zhi    :
+__________________________________________________
 
