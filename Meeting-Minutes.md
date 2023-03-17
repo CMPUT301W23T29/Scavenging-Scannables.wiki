@@ -192,7 +192,7 @@ darren : Discussed distribution of work for final checkpoint, Shunyu and I will 
 
 glory  :
 
-jchen  :
+jchen  : Demo the project, Split the rest of the user stories. me and Zhi will work on the highest 10 score QR codes and some updates of user profile
 
 rkorde :
 
