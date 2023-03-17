@@ -198,6 +198,7 @@ rkorde :
 
 shunyu :
 
-zhi    :
+zhi    :Demo the project, Split the rest of the user stories. Rex and me will work on show highest 10 score qrcodes, and some update of user profile
+
 __________________________________________________
 
