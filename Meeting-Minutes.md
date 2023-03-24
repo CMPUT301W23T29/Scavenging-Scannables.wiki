@@ -204,7 +204,7 @@ __________________________________________________
 Date: 03/23/2023
 
 
-darren : Worked on implementing map functionality with shunyu, added google maps API to project
+darren : Worked on implementing map functionality with Shunyu, added google maps API to project
 
 glory  : 
 
