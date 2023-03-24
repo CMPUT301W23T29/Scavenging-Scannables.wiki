@@ -190,7 +190,7 @@ Date: 03/16/2023
 
 darren : Discussed distribution of work for final checkpoint, Shunyu and I will implement geolocation functionality.
 
-glory  :
+glory  : Discussed plan for the rest of the project, decided to work on image functionality with Rahul
 
 jchen  : Demo the project, Split the rest of the user stories. me and Zhi will work on the highest 10 score QR codes and some updates of user profile
 
@@ -206,7 +206,7 @@ Date: 03/23/2023
 
 darren : Worked on implementing map functionality with Shunyu, added google maps API to project
 
-glory  : 
+glory  : Kept working on image functionality
 
 jchen  :
 
