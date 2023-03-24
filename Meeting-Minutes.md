@@ -201,4 +201,23 @@ shunyu :
 zhi    :Demo the project, Split the rest of the user stories. Rex and me will work on show highest 10 score qrcodes, and some update of user profile
 
 __________________________________________________
+Date: 03/23/2023
+
+
+darren : Worked on implementing map functionality with shunyu, added google maps API to project
+
+glory  : 
+
+jchen  :
+
+rkorde : 
+
+shunyu : 
+
+zhi    : 
+
+
+Absence: jchen, zhi
+__________________________________________________
+
 
