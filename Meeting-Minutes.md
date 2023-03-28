@@ -225,7 +225,7 @@ Date: 03/27/2023
 
 darren : Will work on new activity to display QRCode information, will help complete UML aswell
 
-glory  : 
+glory  : Finish up possibly error prone code in scanner functionality, and do the testing and JavaDocs for classes associated with the scanner functionality
 
 jchen  :
 
