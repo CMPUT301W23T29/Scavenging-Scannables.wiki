@@ -223,7 +223,7 @@ __________________________________________________
 Date: 03/27/2023
 
 
-darren : 
+darren : Will work on new activity to display QRCode information, will help complete UML aswell
 
 glory  : 
 
