@@ -208,7 +208,7 @@ darren : Worked on implementing map functionality with Shunyu, added google maps
 
 glory  : Kept working on image functionality
 
-jchen  :
+jchen  : Working on Top10
 
 rkorde : 
 
@@ -227,7 +227,7 @@ darren : Will work on new activity to display QRCode information, will help comp
 
 glory  : Finish up possibly error prone code in scanner functionality, and do the testing and JavaDocs for classes associated with the scanner functionality
 
-jchen  :
+jchen  : debug and did better design of app
 
 rkorde : 
 
