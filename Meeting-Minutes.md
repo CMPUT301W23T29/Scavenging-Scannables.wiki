@@ -227,7 +227,7 @@ darren : Will work on new activity to display QRCode information, will help comp
 
 glory  : Finish up possibly error prone code in scanner functionality, and do the testing and JavaDocs for classes associated with the scanner functionality
 
-jchen  : debug and did better design of app
+jchen  : debug and did better design for app's homefragment
 
 rkorde : 
 
