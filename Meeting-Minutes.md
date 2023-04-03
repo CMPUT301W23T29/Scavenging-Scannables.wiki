@@ -243,7 +243,7 @@ darren : Continued working on UML and discussed project deliverables
 
 glory  : Worked on some bugs related to the scanner 
 
-jchen  : 
+jchen  : Worked on some bugs about Top10 and finduser
 
 rkorde : Working on the UML and discussed UI improvements while also checking if the map worked on QR codes across campus.
 
