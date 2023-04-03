@@ -196,7 +196,7 @@ jchen  : Demo the project, Split the rest of the user stories. me and Zhi will w
 
 rkorde :
 
-shunyu :
+shunyu : Discussed distribution of final checkpoints. Working on map functionality
 
 zhi    :Demo the project, Split the rest of the user stories. Rex and me will work on show highest 10 score qrcodes, and some update of user profile
 
@@ -212,7 +212,7 @@ jchen  : Working on Top10
 
 rkorde : 
 
-shunyu : 
+shunyu : Worked on map functionality. Updated on progress 
 
 zhi    : 
 
@@ -231,7 +231,23 @@ jchen  : debug and did better design for app's homefragment
 
 rkorde : 
 
-shunyu : 
+shunyu : Finished map, helped others with issues.
+
+zhi    : 
+
+__________________________________________________
+
+Date: 03/30/2023
+
+darren : 
+
+glory  : 
+
+jchen  : 
+
+rkorde : 
+
+shunyu : Helped others with issues, discussed UI improvements and other last minute changes.
 
 zhi    : 
 
