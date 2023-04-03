@@ -1,1 +1,2 @@
-![Scavenging Scannables UML](file:///var/folders/d7/0d_38t1n1wl6zs02yvtj6rkh0000gn/T/TemporaryItems/NSIRD_screencaptureui_qrOpEd/Screenshot%202023-04-03%20at%203.25.33%20PM.png)
+![Scavenging Scannables UML]
+<img width="611" alt="Screenshot 2023-04-03 at 3 27 18 PM" src="https://user-images.githubusercontent.com/70373291/229631341-82e47316-3fc8-439d-91a4-14fb559e3c02.png">
