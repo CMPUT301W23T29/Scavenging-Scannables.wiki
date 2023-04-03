@@ -233,7 +233,7 @@ rkorde :
 
 shunyu : Finished map, helped others with issues.
 
-zhi    : 
+zhi    : Add a switch to hide the player's profile
 
 __________________________________________________
 
@@ -249,5 +249,5 @@ rkorde :
 
 shunyu : Helped others with issues, discussed UI improvements and other last minute changes.
 
-zhi    : 
+zhi    : Show the location and photo info of qrcode
 
