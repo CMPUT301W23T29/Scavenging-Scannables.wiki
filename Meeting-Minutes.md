@@ -188,29 +188,29 @@ Absence: Glory
 __________________________________________________
 Date: 03/16/2023
 
-darren : Discussed distribution of work for final checkpoint, Shunyu and I will implement geolocation functionality.
+darren : Discussed distribution of work for the final checkpoint, Shunyu and I will implement geolocation functionality.
 
 glory  : Discussed plan for the rest of the project, decided to work on image functionality with Rahul
 
-jchen  : Demo the project, Split the rest of the user stories. me and Zhi will work on the highest 10 score QR codes and some updates of user profile
+jchen  : Demo the project, Split the rest of the user stories. Zhi and I will work on the highest 10 score QR codes and some updates of the user profile
 
-rkorde :
+rkorde :  Discussed the plan for the remaining part of the project. Working on Image functionality with Glory.
 
-shunyu : Discussed distribution of final checkpoints. Working on map functionality
+shunyu : Discussed distribution of final checkpoints. Working on the map functionality
 
-zhi    :Demo the project, Split the rest of the user stories. Rex and me will work on show highest 10 score qrcodes, and some update of user profile
+zhi    : Demo the project, Split the rest of the user stories. Rex and I will work on show the highest 10 score QR codes and some updates of user profile
 
 __________________________________________________
 Date: 03/23/2023
 
 
-darren : Worked on implementing map functionality with Shunyu, added google maps API to project
+darren : Worked on implementing map functionality with Shunyu, added google maps API to the project
 
 glory  : Kept working on image functionality
 
 jchen  : Working on Top10
 
-rkorde : 
+rkorde :  Kept working on the image functionality with Glory.
 
 shunyu : Worked on map functionality. Updated on progress 
 
@@ -223,15 +223,15 @@ __________________________________________________
 Date: 03/27/2023
 
 
-darren : Will work on new activity to display QRCode information, will help complete UML aswell
+darren : Will work on a new activity to display QRCode information, will help complete UML as well
 
-glory  : Finish up possibly error prone code in scanner functionality, and do the testing and JavaDocs for classes associated with the scanner functionality
+glory  : Finish up possibly error-prone code in scanner functionality, and do the testing and JavaDocs for classes associated with the scanner functionality
 
-jchen  : debug and did better design for app's homefragment
+jchen  : debug and did the better design for the app's home fragment
 
-rkorde : 
+rkorde : Debugged the code with Glory to improve scanner and camera functionality. 
 
-shunyu : Finished map, helped others with issues.
+shunyu : Finished map, and helped others with issues.
 
 zhi    : Add a switch to hide the player's profile
 
@@ -245,9 +245,9 @@ glory  : Worked on some bugs related to the scanner
 
 jchen  : 
 
-rkorde : 
+rkorde : Working on the UML and discussed UI improvements while also checking if the map worked on QR codes across campus.
 
-shunyu : Helped others with issues, discussed UI improvements and other last minute changes.
+shunyu : Helped others with issues, and discussed UI improvements and other last-minute changes.
 
 zhi    : Show the location and photo info of qrcode
 
