@@ -239,7 +239,7 @@ __________________________________________________
 
 Date: 03/30/2023
 
-darren : 
+darren : Continued working on UML and discussed project deliverables
 
 glory  : 
 
