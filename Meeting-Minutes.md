@@ -241,7 +241,7 @@ Date: 03/30/2023
 
 darren : Continued working on UML and discussed project deliverables
 
-glory  : 
+glory  : Worked on some bugs related to the scanner 
 
 jchen  : 
 
